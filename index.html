@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Laboratorio universitario para analizar barreras y diseñar recursos didácticos inclusivos con criterios DUA.">
+<title>Diseñar para todos | Laboratorio inclusivo · Versión 3 · Participantes</title>
+<style>
+:root{color-scheme:light;--navy:#17365d;--blue:#245b8f;--pale:#edf4fa;--ink:#172334;--line:#aab8c8;--gold:#f4c95d;--surface:#fff;--page:#f3f6fa;--muted:#42536a;--focus:#9a5b00}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:17px/1.6 Arial,Helvetica,sans-serif;color:var(--ink);background:var(--page)}
+body.high-contrast{--navy:#000;--blue:#003f9e;--pale:#fff7cc;--ink:#000;--line:#333;--gold:#ffbf00;--surface:#fff;--page:#fff;--muted:#222}
+header{background:var(--navy);color:#fff;padding:1.25rem max(1rem,calc((100% - 980px)/2))}header h1{margin:.2rem 0;font-size:1.8rem;line-height:1.2}header p{margin:.25rem 0}
+main{max-width:980px;margin:1.1rem auto;padding:0 1rem}.skip{position:absolute;left:-9999px;top:auto}.skip:focus{left:1rem;top:1rem;background:#fff;color:#000;padding:.7rem;z-index:10}
+.tools,.progress,.nav,.actions{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center}.tools{justify-content:flex-end;margin:.7rem 0}.progress{margin:1rem 0}.progress button{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:20px;padding:.5rem .8rem;cursor:pointer}.progress button[aria-current="step"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:clamp(1rem,3vw,2rem);box-shadow:0 2px 8px #0000000c}.screen h2{color:var(--navy);margin-top:0}h3{color:var(--blue)}.callout{background:var(--pale);border-left:5px solid var(--blue);padding:.8rem 1rem;margin:1rem 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}.tile{border:1px solid var(--line);border-radius:10px;padding:1rem;background:var(--surface)}
+label{display:block;font-weight:700;margin:.7rem 0 .25rem}textarea,input[type=text],input[type=number],select{width:100%;padding:.75rem;border:1px solid #718096;border-radius:8px;font:inherit;background:var(--surface);color:var(--ink)}textarea{resize:vertical}input[type=checkbox],input[type=radio]{width:1.15rem;height:1.15rem;vertical-align:middle;margin-right:.45rem;accent-color:var(--blue)}.checkline{font-weight:400;display:block;padding:.25rem 0}.action{background:var(--blue);color:white;border:2px solid var(--blue);border-radius:8px;padding:.7rem 1rem;font:inherit;font-weight:700;cursor:pointer}.secondary{background:var(--surface);color:var(--navy);border:2px solid var(--blue);border-radius:8px;padding:.65rem .95rem;font:inherit;cursor:pointer}.action:disabled,.secondary:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.nav{justify-content:space-between;margin-top:1.1rem}.small{font-size:.93rem;color:var(--muted)}.status{min-height:1.5rem;color:var(--muted);font-size:.93rem}.result{white-space:pre-wrap;background:var(--page);border:1px solid var(--line);padding:1rem;border-radius:8px;min-height:3rem;overflow-wrap:anywhere}.badge{display:inline-block;background:#e7f2e8;color:#164b27;padding:.15rem .55rem;border-radius:5px;font-size:.85rem;font-weight:700}.screen[hidden]{display:none!important}footer{max-width:980px;margin:1.5rem auto;padding:0 1rem 2rem;color:var(--muted);font-size:.9rem}.required{color:#8a2500}.table-wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:650px}th,td{border:1px solid var(--line);padding:.55rem;text-align:left;vertical-align:top}th{background:var(--pale)}
+@media(max-width:600px){body{font-size:16px}.nav{flex-direction:column}.nav button{width:100%}.tools{justify-content:flex-start}.progress button{font-size:.9rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido principal</a>
+<header>
+<p>MICROEXPERIENCIA · EDUCACIÓN PRIMARIA · EQUIPO 9</p>
+<h1>Diseñar para todos</h1>
+<p>Laboratorio de recursos didácticos inclusivos con apoyo crítico de IA</p>
+</header>
+<main id="contenido">
+<div class="tools" aria-label="Opciones de visualización">
+<button class="secondary" type="button" id="fontDown" aria-label="Disminuir tamaño del texto">A−</button>
+<button class="secondary" type="button" id="fontUp" aria-label="Aumentar tamaño del texto">A+</button>
+<button class="secondary" type="button" id="contrastBtn" aria-pressed="false">Alto contraste</button>
+</div>
+<p class="small">Completa las actividades en orden. El avance se guarda automáticamente en este navegador mientras esté disponible el almacenamiento local. Si compartes el dispositivo, descarga tu ficha y borra tus respuestas al terminar.</p>
+<div class="callout"><strong>Privacidad:</strong> no escribas nombres, documentos de identidad ni información personal de niños, niñas o participantes. Utiliza ejemplos ficticios o anonimizados.</div>
+<nav class="progress" aria-label="Progreso de la microexperiencia" id="progressNav">
+<button type="button" data-go="0" aria-current="step">1. Inicio</button><button type="button" data-go="1">2. Diagnóstico</button><button type="button" data-go="2">3. Caso</button><button type="button" data-go="3">4. Barreras</button><button type="button" data-go="4">5. Rediseño</button><button type="button" data-go="5">6. Revisión</button><button type="button" data-go="6">7. Aplicación</button><button type="button" data-go="7">8. Opinión</button><button type="button" data-go="8">9. Cierre</button>
+</nav>
+<div class="small" id="stepStatus" aria-live="polite">Pantalla 1 de 9</div>
+
+<section class="panel screen" id="s0">
+<h2 tabindex="-1">Bienvenida: diseñar para que todos participen</h2>
+<p>En esta microexperiencia asumirás el rol de futuro/a docente de Educación Primaria. Analizarás situaciones de aula, identificarás barreras para el aprendizaje y la participación y propondrás mejoras a un material educativo.</p>
+<div class="callout"><strong>Propósito:</strong> diseñar una estrategia y un recurso didáctico más claro, accesible y flexible, considerando los principios del Diseño Universal para el Aprendizaje (DUA).</div>
+<h3>Al finalizar podrás:</h3><ul><li>Reconocer barreras presentes en el diseño de una experiencia.</li><li>Relacionar cada barrera con apoyos pedagógicos pertinentes.</li><li>Proponer materiales con distintas formas de representación, participación y expresión.</li><li>Revisar críticamente la pertinencia de las sugerencias generadas con IA.</li></ul>
+<p><strong>Ruta:</strong> diagnóstico → caso → análisis → rediseño → revisión → aplicación → reflexión.</p>
+<p class="small">Tiempo orientativo: 45 minutos. La actividad no tiene calificación automática: las respuestas serán revisadas por el equipo mediante una rúbrica pedagógica.</p>
+</section>
+
+<section class="panel screen" id="s1" hidden>
+<h2 tabindex="-1">Diagnóstico inicial del desempeño</h2>
+<p>Resuelve esta situación antes de utilizar las orientaciones del laboratorio. Tus respuestas permitirán conocer cómo analizas y adaptas un recurso al inicio de la experiencia.</p>
+<div class="callout"><strong>Caso A:</strong> Una docente de cuarto grado presenta una ficha de lectura con párrafos extensos, vocabulario poco familiar y preguntas que solo pueden responderse mediante textos escritos. Algunos estudiantes tienen dificultades para comprender las instrucciones y participar.</div>
+<label for="pre1">1. Identifica dos barreras presentes en el diseño de la actividad.</label><textarea id="pre1" rows="3" placeholder="Describe las barreras observables en el material, las instrucciones o la actividad."></textarea>
+<label for="pre2">2. Explica por qué esas barreras pueden dificultar el aprendizaje o la participación.</label><textarea id="pre2" rows="3"></textarea>
+<label for="pre3">3. Propón un apoyo pedagógico para cada barrera.</label><textarea id="pre3" rows="3"></textarea>
+<label for="pre4">4. ¿Cómo adaptarías el material para hacerlo más accesible?</label><textarea id="pre4" rows="3"></textarea>
+<label for="pre5">5. Propón dos formas diferentes de demostrar lo aprendido.</label><textarea id="pre5" rows="3"></textarea>
+<p class="small">Responde con tus propias ideas. No hay respuestas automáticas ni se mostrará una puntuación hasta que el equipo revise la producción con la rúbrica.</p>
+</section>
+
+<section class="panel screen" id="s2" hidden>
+<h2 tabindex="-1">Situación de aula para el laboratorio</h2>
+<p>En un aula de quinto grado de Educación Primaria, la docente presenta un tema mediante una diapositiva con párrafos extensos, vocabulario poco familiar y pocas imágenes explicativas. Después pide copiar la información y responder preguntas por escrito en un tiempo único.</p>
+<div class="grid"><div class="tile"><h3>Lo que ocurre</h3><ul><li>Algunos estudiantes piden que se repitan las instrucciones.</li><li>Otros comprenden mejor con ejemplos o esquemas.</li><li>Varios participan poco durante la actividad.</li></ul></div><div class="tile"><h3>Reto docente</h3><p>Mantener el propósito curricular y ofrecer distintas formas de acceder a la información, participar y demostrar lo aprendido.</p></div></div>
+<div class="callout"><strong>Pregunta guía:</strong> ¿Qué barreras genera el diseño de la experiencia? Evita atribuir la dificultad únicamente al estudiante; observa también los materiales, las instrucciones, la metodología y el entorno.</div>
+</section>
+
+<section class="panel screen" id="s3" hidden>
+<h2 tabindex="-1">Analizamos las barreras</h2><p>Registra dos barreras observables en el caso y una posible respuesta pedagógica para cada una.</p>
+<label for="barrier1">Barrera 1</label><textarea id="barrier1" rows="2" placeholder="Ej.: texto extenso y vocabulario poco familiar"></textarea>
+<label for="support1">Apoyo o ajuste 1</label><textarea id="support1" rows="2" placeholder="Ej.: dividir el contenido en ideas clave y añadir ejemplos"></textarea>
+<label for="barrier2">Barrera 2</label><textarea id="barrier2" rows="2" placeholder="Ej.: una sola forma de responder"></textarea>
+<label for="support2">Apoyo o ajuste 2</label><textarea id="support2" rows="2" placeholder="Ej.: permitir respuesta oral, esquema o texto breve"></textarea>
+<p class="small">Criterio: describe lo que ocurre en el entorno de aprendizaje y propone apoyos que mantengan el propósito de aprendizaje.</p>
+</section>
+
+<section class="panel screen" id="s4" hidden>
+<h2 tabindex="-1">Rediseñamos el material</h2><p>Transforma una diapositiva saturada en un recurso más accesible. Puedes consultar estos criterios mientras elaboras tu propuesta.</p>
+<div class="grid"><div class="tile"><h3>Claridad</h3><p>Una idea principal por sección; frases breves; vocabulario explicado.</p></div><div class="tile"><h3>Representación</h3><p>Ejemplos, esquemas o imágenes con propósito; texto alternativo cuando corresponda.</p></div><div class="tile"><h3>Participación</h3><p>Opciones de elección, colaboración y conexión con experiencias cercanas.</p></div><div class="tile"><h3>Expresión</h3><p>Permitir demostrar lo aprendido mediante texto, explicación oral o representación visual.</p></div></div>
+<label for="newTitle">Título claro del material</label><input type="text" id="newTitle" placeholder="Escribe un título breve y significativo">
+<label for="keyIdeas">Ideas clave (máximo tres)</label><textarea id="keyIdeas" rows="4" placeholder="1. ...&#10;2. ...&#10;3. ..."></textarea>
+<label for="examples">Ejemplo o apoyo visual que incorporarías</label><textarea id="examples" rows="3" placeholder="Describe el ejemplo, esquema o imagen y qué ayuda a comprender"></textarea>
+<label for="choices">Opciones para participar o demostrar el aprendizaje</label><textarea id="choices" rows="3" placeholder="Ej.: responder oralmente, elaborar un esquema o escribir una explicación breve"></textarea>
+<label for="humanReview">¿Qué revisarías antes de utilizar una sugerencia de IA?</label><textarea id="humanReview" rows="3" placeholder="Ej.: exactitud, adecuación curricular, lenguaje respetuoso, accesibilidad y pertinencia"></textarea>
+<div class="callout"><strong>Uso crítico de IA:</strong> la IA puede proponer alternativas, pero debes revisar la exactitud, adecuación curricular, lenguaje respetuoso y accesibilidad. No ingreses datos personales.</div>
+</section>
+
+<section class="panel screen" id="s5" hidden>
+<h2 tabindex="-1">Revisión de la propuesta</h2><p>Marca los criterios que cumple tu propuesta. Si alguno no se cumple, vuelve a la pantalla anterior y mejora el diseño.</p>
+<div id="checks">
+<label class="checkline"><input type="checkbox" class="criterion" id="c1"> El contenido presenta ideas breves y organizadas.</label>
+<label class="checkline"><input type="checkbox" class="criterion" id="c2"> El lenguaje es claro y explica términos poco familiares.</label>
+<label class="checkline"><input type="checkbox" class="criterion" id="c3"> Se incluye al menos un ejemplo o apoyo visual pertinente.</label>
+<label class="checkline"><input type="checkbox" class="criterion" id="c4"> Se ofrecen distintas formas de participar o expresar el aprendizaje.</label>
+<label class="checkline"><input type="checkbox" class="criterion" id="c5"> La información fue revisada para evitar errores y estereotipos.</label>
+</div>
+<div class="actions"><button class="secondary" type="button" id="summaryBtn">Generar resumen de mi propuesta</button></div><div class="result" id="summary" aria-live="polite">Aquí aparecerá el resumen de tu propuesta.</div>
+</section>
+
+<section class="panel screen" id="s6" hidden>
+<h2 tabindex="-1">Aplicación: comprobamos lo aprendido</h2>
+<p>Resuelve este segundo caso de manera individual. Aplica lo trabajado en el laboratorio. El equipo comparará esta producción con el diagnóstico inicial utilizando la misma rúbrica de cinco criterios.</p>
+<div class="callout"><strong>Caso B:</strong> En una clase de tercer grado de Primaria, el docente presenta una actividad sobre el cuidado del ambiente mediante una diapositiva con mucha información, instrucciones extensas y una única actividad de respuesta escrita. Algunos estudiantes necesitan ejemplos concretos y otros participan mejor cuando pueden utilizar imágenes o explicar sus ideas oralmente.</div>
+<label for="post1">1. Identifica dos barreras presentes en el diseño de la actividad.</label><textarea id="post1" rows="3"></textarea>
+<label for="post2">2. Explica por qué esas barreras pueden dificultar el aprendizaje o la participación.</label><textarea id="post2" rows="3"></textarea>
+<label for="post3">3. Propón un apoyo pedagógico para cada barrera.</label><textarea id="post3" rows="3"></textarea>
+<label for="post4">4. ¿Cómo adaptarías el material para hacerlo más accesible?</label><textarea id="post4" rows="3"></textarea>
+<label for="post5">5. Propón dos formas diferentes de demostrar lo aprendido.</label><textarea id="post5" rows="3"></textarea>
+<p class="small">La evaluación no se califica automáticamente. El equipo docente asignará los niveles con la rúbrica común y conservará las respuestas codificadas.</p>
+</section>
+
+<section class="panel screen" id="s7" hidden>
+<h2 tabindex="-1">Tu experiencia con el laboratorio</h2><p>Indica tu nivel de acuerdo con cada afirmación. Escala: 1 = Totalmente en desacuerdo; 2 = En desacuerdo; 3 = Ni de acuerdo ni en desacuerdo; 4 = De acuerdo; 5 = Totalmente de acuerdo.</p>
+<div class="table-wrap"><table><thead><tr><th>Afirmación</th><th>Valoración</th></tr></thead><tbody>
+<tr><td>1. Las instrucciones fueron claras y comprensibles.</td><td><select id="f1" aria-label="Valoración afirmación 1"><option value="">Seleccionar</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+<tr><td>2. La navegación entre las pantallas fue sencilla.</td><td><select id="f2" aria-label="Valoración afirmación 2"><option value="">Seleccionar</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+<tr><td>3. El caso se relacionó con situaciones de Educación Primaria.</td><td><select id="f3" aria-label="Valoración afirmación 3"><option value="">Seleccionar</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+<tr><td>4. Las actividades me ayudaron a identificar barreras.</td><td><select id="f4" aria-label="Valoración afirmación 4"><option value="">Seleccionar</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+<tr><td>5. Los criterios me ayudaron a diseñar materiales inclusivos.</td><td><select id="f5" aria-label="Valoración afirmación 5"><option value="">Seleccionar</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+<tr><td>6. El recurso me ayudó a comprender cómo aplicar el DUA.</td><td><select id="f6" aria-label="Valoración afirmación 6"><option value="">Seleccionar</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+<tr><td>7. El tiempo fue suficiente para desarrollar las actividades.</td><td><select id="f7" aria-label="Valoración afirmación 7"><option value="">Seleccionar</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+<tr><td>8. El laboratorio puede fortalecer mis competencias docentes.</td><td><select id="f8" aria-label="Valoración afirmación 8"><option value="">Seleccionar</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></td></tr>
+</tbody></table></div>
+<label for="useful">¿Qué parte del laboratorio te resultó más útil?</label><textarea id="useful" rows="2"></textarea>
+<label for="difficulty">¿Qué dificultad encontraste durante su utilización?</label><textarea id="difficulty" rows="2"></textarea>
+<label for="improve">¿Qué mejorarías del recurso?</label><textarea id="improve" rows="2"></textarea>
+</section>
+
+<section class="panel screen" id="s8" hidden>
+<h2 tabindex="-1">Cierre y descarga de evidencias</h2>
+<p>Antes de terminar, revisa que hayas respondido las actividades. Puedes generar un archivo con tus respuestas para entregarlo al equipo investigador.</p>
+<div class="callout"><strong>Recuerda:</strong> tus respuestas serán analizadas por el equipo mediante una rúbrica. La encuesta de satisfacción describe tu experiencia, pero no sustituye la evaluación de tu desempeño.</div>
+<div class="actions"><button class="action" type="button" id="submitBtn">Enviar mis respuestas</button><button class="secondary" type="button" id="downloadBtn">Descargar ficha completa (.txt)</button><button class="secondary" type="button" id="printBtn">Imprimir / Guardar como PDF</button><button class="secondary" type="button" id="clearBtn">Borrar mis respuestas de este navegador</button></div>
+<label class="checkline"><input type="checkbox" id="consent"> Acepto que mis respuestas anónimas se envíen al equipo investigador.</label>
+<p class="status" id="submitStatus" role="status" aria-live="polite"></p>
+<p class="status" id="downloadStatus" role="status" aria-live="polite"></p>
+<h3>Resumen de integridad de la actividad</h3><p id="completion" class="result" aria-live="polite">Se actualizará al llegar a esta pantalla.</p>
+<p class="small">Al pulsar «Enviar mis respuestas», tus respuestas se guardan de forma anónima en la base del equipo. La descarga del .txt sigue disponible como copia personal y se realiza en tu dispositivo.</p>
+</section>
+
+
+<div class="nav"><button class="secondary" type="button" id="prev">← Anterior</button><button class="action" type="button" id="next">Siguiente →</button></div>
+<p class="status" id="saveStatus" role="status" aria-live="polite">El guardado local está preparado.</p>
+</main>
+<footer>Equipo 9 · Versión para participantes. Completa las actividades y descarga tu ficha para entregarla al equipo. No incluye la rúbrica interna de evaluación.</footer>
+<script>
+(()=>{
+const STORAGE_KEY='equipo9_disenar_todos_v3_participante';
+const screens=[...document.querySelectorAll('.screen')],steps=[...document.querySelectorAll('[data-go]')];
+let current=0,saveTimer=null;
+const fields=[...document.querySelectorAll('textarea,input[type="text"],select,input[type="checkbox"]')].filter(el=>el.id!=='consent');
+function status(msg){document.getElementById('saveStatus').textContent=msg}
+function collect(){const data={};fields.forEach(el=>{data[el.id]=el.type==='checkbox'?el.checked:el.value});return data}
+function save(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(collect()));status('Respuestas guardadas en este navegador.')}catch(e){status('No fue posible guardar automáticamente. Descarga tu ficha antes de salir.')}}
+function restore(){try{const data=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}');fields.forEach(el=>{if(Object.prototype.hasOwnProperty.call(data,el.id)){if(el.type==='checkbox')el.checked=!!data[el.id];else el.value=data[el.id]}});status('Se recuperaron las respuestas guardadas en este navegador.')}catch(e){status('No se pudieron recuperar respuestas anteriores. Puedes continuar y descargar tu ficha.')}}
+function show(i){current=Math.max(0,Math.min(screens.length-1,i));screens.forEach((s,n)=>s.hidden=n!==current);steps.forEach((b,n)=>{if(n===current)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current')});document.getElementById('prev').disabled=current===0;document.getElementById('next').disabled=current===screens.length-1;document.getElementById('stepStatus').textContent=`Pantalla ${current+1} de ${screens.length}`;const heading=screens[current].querySelector('h2');if(heading){heading.setAttribute('tabindex','-1');heading.focus()}if(current===8)updateCompletion();window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}
+steps.forEach(b=>b.addEventListener('click',()=>show(Number(b.dataset.go))));document.getElementById('prev').addEventListener('click',()=>show(current-1));document.getElementById('next').addEventListener('click',()=>show(current+1));
+fields.forEach(el=>{el.addEventListener('input',()=>{clearTimeout(saveTimer);saveTimer=setTimeout(save,250)});el.addEventListener('change',save)});
+function val(id){const el=document.getElementById(id);return el?(el.type==='checkbox'?(el.checked?'Sí':'No'):(el.value.trim()||'No respondido')):'No disponible'}
+function report(){const lines=['DISEÑAR PARA TODOS – LABORATORIO DE RECURSOS DIDÁCTICOS INCLUSIVOS','Equipo 9 · Versión 3','Aviso: no incluir datos personales. Las respuestas se guardan localmente y se descargan por decisión del participante.','', 'DIAGNÓSTICO INICIAL – CASO A',`1. Barreras: ${val('pre1')}`,`2. Explicación: ${val('pre2')}`,`3. Apoyos: ${val('pre3')}`,`4. Adaptación: ${val('pre4')}`,`5. Formas de expresión: ${val('pre5')}`,'','ANÁLISIS DEL CASO',`Barrera 1: ${val('barrier1')}`,`Apoyo 1: ${val('support1')}`,`Barrera 2: ${val('barrier2')}`,`Apoyo 2: ${val('support2')}`,'','REDISEÑO',`Título: ${val('newTitle')}`,`Ideas clave: ${val('keyIdeas')}`,`Ejemplo/apoyo visual: ${val('examples')}`,`Opciones de participación/expresión: ${val('choices')}`,`Revisión humana de IA: ${val('humanReview')}`,'','LISTA DE REVISIÓN',...['c1','c2','c3','c4','c5'].map((id,i)=>`${i+1}. ${val(id)}`),'','APLICACIÓN – CASO B',`1. Barreras: ${val('post1')}`,`2. Explicación: ${val('post2')}`,`3. Apoyos: ${val('post3')}`,`4. Adaptación: ${val('post4')}`,`5. Formas de expresión: ${val('post5')}`,'','ENCUESTA DE EXPERIENCIA',...Array.from({length:8},(_,i)=>`${i+1}. ${val('f'+(i+1))}`),`Parte útil: ${val('useful')}`,`Dificultad: ${val('difficulty')}`,`Mejora sugerida: ${val('improve')}`,'','Nota: la evaluación del desempeño será realizada por el equipo docente/investigador mediante una rúbrica independiente, a partir de las respuestas entregadas.'];return lines.join('\n')}
+document.getElementById('summaryBtn').addEventListener('click',()=>{const n=['c1','c2','c3','c4','c5'].filter(id=>document.getElementById(id).checked).length;document.getElementById('summary').textContent=`Barrera 1: ${val('barrier1')}\nApoyo 1: ${val('support1')}\nBarrera 2: ${val('barrier2')}\nApoyo 2: ${val('support2')}\nMaterial: ${val('newTitle')}\nIdeas clave: ${val('keyIdeas')}\nEjemplo/apoyo: ${val('examples')}\nOpciones: ${val('choices')}\nCriterios de revisión marcados: ${n} de 5.`});
+function updateCompletion(){const answered=fields.filter(el=>el.type==='checkbox'?el.checked:el.value.trim()!=='').length;document.getElementById('completion').textContent=`Campos o criterios con respuesta: ${answered} de ${fields.length}. Esta cifra solo informa el avance de llenado; no es una calificación de aprendizaje.`}
+document.getElementById('downloadBtn').addEventListener('click',()=>{const blob=new Blob(['\ufeff'+report()],{type:'text/plain;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='Equipo9_Disenar_para_Todos_respuestas.txt';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);document.getElementById('downloadStatus').textContent='Se solicitó la descarga de la ficha completa. Comprueba la carpeta de descargas.'});
+document.getElementById('printBtn').addEventListener('click',()=>window.print());
+document.getElementById('clearBtn').addEventListener('click',()=>{if(confirm('¿Seguro que deseas borrar todas las respuestas guardadas en este navegador? Esta acción no se puede deshacer.')){fields.forEach(el=>{if(el.type==='checkbox')el.checked=false;else el.value=''});localStorage.removeItem(STORAGE_KEY);document.getElementById('summary').textContent='Aquí aparecerá el resumen de tu propuesta.';document.getElementById('downloadStatus').textContent='';status('Se borraron las respuestas guardadas en este navegador.')}});
+document.getElementById('contrastBtn').addEventListener('click',e=>{const on=document.body.classList.toggle('high-contrast');e.currentTarget.setAttribute('aria-pressed',String(on));e.currentTarget.textContent=on?'Contraste normal':'Alto contraste'});
+let fontSize=17;document.getElementById('fontUp').addEventListener('click',()=>{fontSize=Math.min(22,fontSize+1);document.body.style.fontSize=fontSize+'px'});document.getElementById('fontDown').addEventListener('click',()=>{fontSize=Math.max(15,fontSize-1);document.body.style.fontSize=fontSize+'px'});
+const SHEETS_URL='https://script.google.com/macros/s/AKfycbzBnWTqHc3zerVC_2bN0vMINg0ctdtSOdvro0_Mzu1UtjNppExkU_6w_uQPVRWqBRI/exec';
+let pendingId=null;
+document.getElementById('submitBtn').addEventListener('click',async()=>{
+  const st=document.getElementById('submitStatus'),btn=document.getElementById('submitBtn'),consent=document.getElementById('consent');
+  if(!consent.checked){st.textContent='Marca la casilla de consentimiento para enviar.';return}
+  const filled=fields.filter(el=>el.type!=='checkbox'&&el.value.trim()!=='').length;
+  if(!filled){st.textContent='Aún no hay respuestas para enviar.';return}
+  pendingId=pendingId||(crypto.randomUUID?crypto.randomUUID():Date.now()+'-'+Math.random().toString(16).slice(2));
+  btn.disabled=true;st.textContent='Enviando…';
+  try{
+    const r=await fetch(SHEETS_URL,{method:'POST',body:JSON.stringify({submissionId:pendingId,answers:collect()})});
+    const j=await r.json();
+    if(!j.ok)throw new Error(j.error||'Error');
+    fields.forEach(el=>{if(el.type==='checkbox')el.checked=false;else el.value=''});
+    consent.checked=false;
+    try{localStorage.removeItem(STORAGE_KEY)}catch(e){}
+    pendingId=null;
+    document.getElementById('summary').textContent='Aquí aparecerá el resumen de tu propuesta.';
+    st.textContent='¡Respuestas enviadas! Gracias por participar. El formulario quedó limpio para una nueva persona.';
+  }catch(e){
+    st.textContent='No se pudo enviar. Revisa tu conexión y vuelve a intentarlo (no se duplicará).';
+  }
+  btn.disabled=false;
+});
+restore();show(0);
+})();
+</script>
+</body>
+</html>
